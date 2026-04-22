@@ -1,0 +1,9 @@
+@echo off
+echo Coatinc Verzinkerij Planning Optimizer starten...
+echo.
+echo Stap 1: Afhankelijkheden installeren...
+python -m pip install -r requirements.txt --quiet
+echo.
+echo Stap 2: App starten...
+python -m streamlit run app.py
+pause
